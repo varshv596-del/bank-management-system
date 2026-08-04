@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:420px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c3e50;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+.account{
+    margin-top:15px;
+    padding:15px;
+    background:#f8f9fa;
+    border-radius:8px;
+    border-left:5px solid #007bff;
+}
+
+.account button{
+    background:red;
+    margin-top:10px;
+}
+
+.account button:hover{
+    background:darkred;
+}.action-btn{
+    width:48%;
+    margin-top:10px;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.deposit{
+    background:#28a745;
+}
+
+.deposit:hover{
+    background:#218838;
+}
+
+.withdraw{
+    background:#ff9800;
+}
+
+.withdraw:hover{
+    background:#e68900;
+}
+
+.delete{
+    background:#dc3545;
+}
+
+.delete:hover{
+    background:#b52a37;
+}
